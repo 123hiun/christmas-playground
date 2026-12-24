@@ -2,7 +2,7 @@
 
 单文件程序化 Three.js 3D 沙盘，打开即见，无需构建或外部资源。
 
-在线预览：https://<owner>.github.io/christmas-playground/
+在线预览：https://123hiun.github.io/christmas-playground/
 
 - 拖拽 / 单指：旋转；滚轮 / 捏合：缩放
 - 1 / 2 / 3：白天 / 傍晚 / 雪夜
